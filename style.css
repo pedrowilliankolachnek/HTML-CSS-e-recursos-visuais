@@ -1,0 +1,55 @@
+@charset "UTF-8";
+
+/*Cores e organização — CSS*/
+body {
+    background-color: #101020;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background-color: #202040;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #8a2be2;
+}
+
+nav {
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+/*Jogos e botão — CSS*/
+button {
+    background-color: #8a2be2;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.jogos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.jogo {
+    background-color: #202040;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #202040;
+    padding: 15px;
+    margin-top: 30px;
+}
